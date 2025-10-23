@@ -1,0 +1,14 @@
+C:\Users\Ilham\Desktop\practicing myself\Get Set\Student Management (Get Set)\bin\Debug\net8.0\Student Management (Get Set).exe
+C:\Users\Ilham\Desktop\practicing myself\Get Set\Student Management (Get Set)\bin\Debug\net8.0\Student Management (Get Set).deps.json
+C:\Users\Ilham\Desktop\practicing myself\Get Set\Student Management (Get Set)\bin\Debug\net8.0\Student Management (Get Set).runtimeconfig.json
+C:\Users\Ilham\Desktop\practicing myself\Get Set\Student Management (Get Set)\bin\Debug\net8.0\Student Management (Get Set).dll
+C:\Users\Ilham\Desktop\practicing myself\Get Set\Student Management (Get Set)\bin\Debug\net8.0\Student Management (Get Set).pdb
+C:\Users\Ilham\Desktop\practicing myself\Get Set\Student Management (Get Set)\obj\Debug\net8.0\Student Management (Get Set).GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ilham\Desktop\practicing myself\Get Set\Student Management (Get Set)\obj\Debug\net8.0\Student Management (Get Set).AssemblyInfoInputs.cache
+C:\Users\Ilham\Desktop\practicing myself\Get Set\Student Management (Get Set)\obj\Debug\net8.0\Student Management (Get Set).AssemblyInfo.cs
+C:\Users\Ilham\Desktop\practicing myself\Get Set\Student Management (Get Set)\obj\Debug\net8.0\Student Management (Get Set).csproj.CoreCompileInputs.cache
+C:\Users\Ilham\Desktop\practicing myself\Get Set\Student Management (Get Set)\obj\Debug\net8.0\Student Management (Get Set).dll
+C:\Users\Ilham\Desktop\practicing myself\Get Set\Student Management (Get Set)\obj\Debug\net8.0\refint\Student Management (Get Set).dll
+C:\Users\Ilham\Desktop\practicing myself\Get Set\Student Management (Get Set)\obj\Debug\net8.0\Student Management (Get Set).pdb
+C:\Users\Ilham\Desktop\practicing myself\Get Set\Student Management (Get Set)\obj\Debug\net8.0\Student Management (Get Set).genruntimeconfig.cache
+C:\Users\Ilham\Desktop\practicing myself\Get Set\Student Management (Get Set)\obj\Debug\net8.0\ref\Student Management (Get Set).dll
